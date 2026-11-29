@@ -1,0 +1,21 @@
+===========================================
+ THE LAST TRAIN - FINAL SESSION REPORT     
+===========================================
+Outcome        : DEFEAT
+Final Location : F3-R4
+Final Score    : 40 / 520
+Remaining Energy: 36
+Remaining Time  : 0
+
+Objective Checklist:
+  Master Key Collected   : YES
+  Clue Digits (4, 2, 7)  : 4-?-?
+  Cabinet Unlocked       : NO
+  Train Key Acquired     : NO
+  Fuse Installed         : YES
+  Lift Pass Collected    : NO
+  Passenger Rescued      : NO
+  Cat Secured            : NO
+  Train Prepared/Boarded : NO
+
+Total Logged Actions: 35
